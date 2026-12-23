@@ -27,6 +27,7 @@ Raiders '78 TV puts the 1978 arcade invaders game on your Android TV, rule for r
 - **Daily Challenge:** Two twists, the same for everyone each day, with a streak to keep.
 - **Home '80 rules:** The 36-raider home version, with moving shields, zigzag bombs, fast bombs, invisible raiders and a wide cannon.
 - **Computer players:** Easy, Medium or Hard. They fill an empty seat, and take over if someone leaves.
+- **Two at once:** When both play together, each cannon has its number and its player's own colour, so nobody loses track.
 - **Practice:** Choose a wave, slow the game down and count your shots.
 
 ### Phones, remote or controller
@@ -38,11 +39,11 @@ Raiders '78 TV puts the 1978 arcade invaders game on your Android TV, rule for r
 
 ### Kept for every player
 
-- **High scores and recordings:** A top ten for every mode, rule set and difficulty. Watch the best games again at 1x, 2x or 4x.
+- **High scores and recordings:** A top ten for every mode, rule set and difficulty, and separate ones for games with the switches changed. Watch the best games again at 1x, 2x or 4x.
 - **46 awards:** Kept for each player, with totals for accuracy, motherships, streaks and time played.
 - **Save for later:** Stop a game half way and pick it up another day.
 - **Seven skins:** Arcade overlay strips, black and white, living-room TV, neon vector, synthwave, pocket LCD and clean modern, with scan lines, curve and glow you can adjust.
-- **Easier to see:** Colour-blind colours, high contrast and reduced flashing.
+- **Easier to see:** Colour-blind colours, high contrast, reduced flashing, and a picture size setting for TVs that cut off the edges.
 
 ## Download the Raiders '78 TV APK
 
