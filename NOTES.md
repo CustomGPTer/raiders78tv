@@ -1,7 +1,7 @@
-Raiders '78 TV 1.0.2: games that wait for you, and a TV that knows you again.
+Raiders '78 TV 1.0.3: the TV remote works on more TVs.
 
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the raiders wait until you carry on.
-- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
+- The TV remote now works in two-player games on TVs that list their own remote as a game controller. On those, the player using the remote couldn't move or fire.
+- Those TVs no longer show their remote as a second controller when you choose who plays with what.
 
 Everything saved on the TV stays when you update.
 
