@@ -1,7 +1,6 @@
-Raiders '78 TV 1.0.3: the TV remote works on more TVs.
+Raiders '78 TV 1.0.4: phones stay awake during a game.
 
-- The TV remote now works in two-player games on TVs that list their own remote as a game controller. On those, the player using the remote couldn't move or fire.
-- Those TVs no longer show their remote as a second controller when you choose who plays with what.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
