@@ -1,7 +1,8 @@
-Raiders '78 TV 1.0.5
+Raiders '78 TV 1.0.6: put right for TVs set to languages like Arabic and Hebrew.
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Raiders '78 TV follows your TV's language, or pick one in Settings > Language.
+- On a TV set to Arabic, Hebrew or another language that's written from the right, the pages came out back to front. They now stay the right way round.
+- Every score on those TVs is written in the same figures as the rest of the game.
 
-Nothing else has changed. Install over your current Raiders '78 TV to keep everything.
+Everything saved on the TV stays when you update.
+
+More: https://torusapps.com/raiders78tv/
